@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 8d922771a411822e669045056f3639202cd67da1 CutFlow Builder <builder@cutflow.local> 1798454762 +0000	branch: Created from HEAD
+8d922771a411822e669045056f3639202cd67da1 5bc2e340787ebf0c072029c817c21bcb4d3db230 CutFlow Builder <builder@cutflow.local> 1798454762 +0000	commit: feat(app): wire thin modular App.jsx shell

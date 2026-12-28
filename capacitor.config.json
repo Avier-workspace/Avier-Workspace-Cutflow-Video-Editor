@@ -1,0 +1,7 @@
+{
+  "appId": "com.cutflow.videoeditor",
+  "appName": "CutFlow Studio",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": { "allowMixedContent": true, "backgroundColor": "#09090B" }
+}

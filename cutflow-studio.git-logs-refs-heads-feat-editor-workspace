@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 6e9436d247f270b9d0a340503ebd13b29cdce49e CutFlow Builder <builder@cutflow.local> 1798454762 +0000	branch: Created from HEAD
+6e9436d247f270b9d0a340503ebd13b29cdce49e 68e1414306ebd2f5d551a01582859b176c1db3f3 CutFlow Builder <builder@cutflow.local> 1798454762 +0000	commit: feat(workspace): add HeaderBar, PreviewMonitor, MediaLibrary, InspectorPanel, Timeline, and dialogs
